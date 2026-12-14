@@ -1,6 +1,6 @@
 id=A4D0E67EB994
-seq=9
-lock=1
+seq=10
+lock=0
 models=3,4,5,7
 esp_ver=4
 esp_file=esp_v4_9d0fedf9.bin
@@ -10,4 +10,4 @@ pic_ver=3
 pic_file=pic_v3_629edf11.bin
 pic_size=26976
 pic_sha=629edf11417f1708de97acfaed8a4a6fa8db3f404e3ee97b9db60423203d45e7
-sig=93becc0ab373bee35805476b7abe73d8ad2da7cd3bb8a15ee0270a2138a5bc02
+sig=340aa719fd9a2ce8694f88c4e7b8a8e63f35598bec2f3b4e96833bc8643ed9f0
